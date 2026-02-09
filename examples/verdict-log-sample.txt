@@ -1,0 +1,58 @@
+================================================================================
+QUARANTINE VERDICT LOG
+================================================================================
+FILE:     SpotifySetup.exe
+SHA256:   3a7bd3e2360a3d29eea436fcfb7e44c735d117c42d1c1835420b6b9942dd4f1b
+SIZE:     1.24 MB
+TYPE:     .exe
+TIME:     2025-01-15 14:32:07.421
+VERDICT:  SAFE: SpotifySetup.exe - Spotify, legitimate music streaming installer
+================================================================================
+
+
+================================================================================
+QUARANTINE VERDICT LOG
+================================================================================
+FILE:     x9fk2.exe
+SHA256:   e5b8a0f7d4c3b2a1e5f8d7c6b5a4e3f2d1c0b9a8f7e6d5c4b3a2f1e0d9c8b7a6
+SIZE:     0.04 MB
+TYPE:     .exe
+TIME:     2025-01-15 15:01:33.187
+VERDICT:  DANGEROUS: x9fk2.exe - Random character filename, only 41KB (likely dropper/stub), unknown source
+================================================================================
+
+
+================================================================================
+QUARANTINE VERDICT LOG
+================================================================================
+FILE:     Discrod-Setup.exe
+SHA256:   f1e2d3c4b5a6f7e8d9c0b1a2f3e4d5c6b7a8f9e0d1c2b3a4f5e6d7c8b9a0f1e2
+SIZE:     78.5 MB
+TYPE:     .exe
+TIME:     2025-01-16 09:15:42.318
+VERDICT:  DANGEROUS: Discrod-Setup.exe - Misspelled company name (Discord vs Discrod), likely typosquatted malware
+================================================================================
+
+
+================================================================================
+QUARANTINE VERDICT LOG
+================================================================================
+FILE:     vlc-3.0.20-win64.exe
+SHA256:   a9b8c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f0a9b8
+SIZE:     42.31 MB
+TYPE:     .exe
+TIME:     2025-01-16 11:45:19.742
+VERDICT:  SAFE: vlc-3.0.20-win64.exe - VLC media player, well-known open source project, reasonable size
+================================================================================
+
+
+================================================================================
+QUARANTINE VERDICT LOG
+================================================================================
+FILE:     windows-crack-activator.exe
+SHA256:   b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2
+SIZE:     0.02 MB
+TYPE:     .exe
+TIME:     2025-01-17 03:22:58.091
+VERDICT:  DANGEROUS: windows-crack-activator.exe - Claims to be crack/activator (common malware disguise), extremely small size (20KB)
+================================================================================

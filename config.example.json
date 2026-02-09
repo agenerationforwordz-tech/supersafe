@@ -1,0 +1,18 @@
+{
+  "staging_folder": "C:\\MyAgent\\quarantine",
+  "quarantine_drive": "F:\\incoming",
+  "approved_folder": "C:\\MyAgent\\downloads-approved",
+  "verdict_log_folder": "C:\\MyAgent\\verdict-logs",
+  "emergency_eject_drive": "F",
+  "security_log": "C:\\MyAgent\\logs\\security-events.log",
+  "reviewer_command": "claude -p --permission-mode bypassPermissions",
+  "reviewer_working_dir": "C:\\MyAgent",
+  "known_safe_companies": [
+    "Steam", "Discord", "WhatsApp", "Microsoft", "Google", "Mozilla",
+    "Epic Games", "Zoom", "Slack", "Spotify", "Adobe", "Brave",
+    "Chrome", "Firefox", "VLC", "7-Zip", "VS Code", "Git",
+    "Node.js", "Python", "NVIDIA", "AMD", "Intel"
+  ],
+  "min_safe_size_kb": 100,
+  "max_safe_size_mb": 500
+}

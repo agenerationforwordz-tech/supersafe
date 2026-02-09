@@ -1,0 +1,19 @@
+# User config (contains personal paths - never commit this)
+config.json
+
+# PowerShell temp files
+*.tmp
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Signature verification (private - never commit)
+*signature*
+*SIGNATURE*
+verify-signatures*
+embed-signatures*
