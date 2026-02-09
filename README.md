@@ -198,10 +198,10 @@ You can run this entire system for **$20/month or completely free** depending on
 | SuperSafe scripts | Free (this repo) |
 | Windows + PowerShell | Free (already on your PC) |
 | Old USB stick or SD card | Free (you probably have one in a drawer) |
-| **LLM Reviewer (Option A):** [Claude Code Max](https://claude.ai) | $20/month |
+| **LLM Reviewer (Option A):** [Claude Code Plus](https://claude.ai) | $20/month |
 | **LLM Reviewer (Option B):** [Ollama](https://ollama.com/) with a local model | Free (runs on your GPU) |
 
-In production, we use **Claude Code Max ($20/month)** as the reviewer. It's the same Claude Code you use for development - the watcher just pipes a prompt to it and reads the verdict. You don't need a separate API key or credits. If you already have Claude Code for coding, you already have the reviewer.
+In production, we use **Claude Code Plus ($20/month)** as the reviewer. It's the same Claude Code you use for development - the watcher just pipes a prompt to it and reads the verdict. You don't need a separate API key or credits. If you already have Claude Code for coding, you already have the reviewer.
 
 If you want to run it for $0/month, use Ollama with a local model like Llama 3.1 or Qwen 2.5. It runs entirely on your GPU, no cloud needed. The watcher works the same way - it just pipes the prompt to `ollama run` instead of `claude -p`.
 
@@ -210,7 +210,7 @@ If you want to run it for $0/month, use Ollama with a local model like Llama 3.1
 - **Windows 10/11** with PowerShell 5.1+ (macOS/Linux support planned)
 - **A removable drive** - SD card, USB flash drive, or any ejectable media (must be NTFS formatted for execute lockdown)
 - **An LLM CLI tool** for file review - any of these work:
-  - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) (`claude -p`) - $20/month with Claude Code Max
+  - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) (`claude -p`) - $20/month with Claude Code Plus
   - [Codex CLI](https://github.com/openai/codex) with prompt mode
   - [Ollama](https://ollama.com/) with a local model - free, runs on your GPU
   - Any CLI tool that accepts a text prompt and outputs text
