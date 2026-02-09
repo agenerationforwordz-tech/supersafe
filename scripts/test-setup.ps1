@@ -1,10 +1,10 @@
 # =====================================================
 # TEST SETUP - Verify SuperSafe is working
 # =====================================================
-# SuperSafe v1.0
+# SuperSafe v1.1
 # Copyright (c) 2026 A Generation Forwordz Foundation (501c3)
 # https://github.com/agenerationforwordz-tech/supersafe
-# Licensed under CC-BY-NC-SA 4.0 - Do not sell.
+# Licensed under PolyForm Noncommercial 1.0.0 - Do not sell.
 # =====================================================
 # Drops a safe test file and a dangerous test file into
 # your staging folder so you can verify the full pipeline.

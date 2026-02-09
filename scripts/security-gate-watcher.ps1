@@ -1,10 +1,10 @@
 ﻿# =====================================================
 # SECURITY GATE WATCHER - AI Agent Quarantine System
 # =====================================================
-# SuperSafe v1.0
+# SuperSafe v1.1
 # Copyright (c) 2026 A Generation Forwordz Foundation (501c3)
 # https://github.com/agenerationforwordz-tech/supersafe
-# Licensed under CC-BY-NC-SA 4.0 - Do not sell.
+# Licensed under PolyForm Noncommercial 1.0.0 - Do not sell.
 # =====================================================
 # Your AI agent downloads files to a staging folder.
 # THIS SCRIPT instantly moves each file to a removable

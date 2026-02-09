@@ -475,9 +475,9 @@ Born from running Nova - an autonomous AI agent powered by a 20B parameter open 
 
 ## License
 
-**CC-BY-NC-SA 4.0** (Creative Commons Attribution-NonCommercial-ShareAlike 4.0)
+**PolyForm Noncommercial 1.0.0**
 
-This project is **source-available** for noncommercial use. The full source code is here for you to use, learn from, modify, and share - but you cannot sell it or use it commercially. This is not an OSI-approved open source license, and we're upfront about that. We chose this license because we want everyone to benefit from it without someone repackaging it for profit.
+This project is **source-available** for noncommercial use. The full source code is here for you to use, learn from, modify, and share - but you cannot sell it or use it commercially. This is not an OSI-approved open source license, and we're upfront about that. We chose PolyForm Noncommercial because it was written specifically for software (unlike Creative Commons, which was designed for creative content). It clearly covers source code, dependencies, and distribution without the ambiguity that CC licenses have when applied to code.
 
 Use it, improve it, share it, learn from it. Keep it free, give credit. **Do not sell it.**
 
